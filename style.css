@@ -1,0 +1,185 @@
+/* Variables de colores */
+:root {
+    --background: #17191c;
+    --background-secondary: #22262b;
+    --panel: #292e34;
+    --panel-hover: #343b43;
+    --border: #454d55;
+    --gold: #c5a45b;
+    --gold-light: #e0c47e;
+    --text: #e0e0e0;
+    --text-secondary: #aeb6bd;
+    --link: #70a9d8;
+}
+
+/* Configuración general */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+h1{
+  text-align: center;
+}
+
+/* Enlaces */
+a {
+    color: var(--link);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--gold-light);
+    text-decoration: underline;
+}
+
+/* Cabecera */
+header {
+    background: #20252a;
+    border-bottom: 3px solid var(--gold);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: var(--gold-light);
+    margin: 0;
+    font-size: 32px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Navegación */
+nav {
+    background: #292e34;
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+}
+
+nav a {
+    display: inline-block;
+    color: var(--text);
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--gold-light);
+}
+
+/* Contenedor principal */
+main {
+    max-width: 1250px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+/* Títulos */
+h2 {
+    color: var(--gold-light);
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 6px;
+    margin-top: 30px;
+}
+
+h3 {
+    color: #d6bd83;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 5px;
+}
+
+/* Imágenes */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.imagen {
+    display: block;
+    margin: 15px auto;
+    border: 1px solid var(--border);
+    padding: 5px;
+    background: var(--panel);
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--background-secondary);
+    margin: 20px 0;
+}
+
+th {
+    background: #343b43;
+    color: var(--gold-light);
+    padding: 12px;
+    border: 1px solid var(--border);
+    text-align: center;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid var(--border);
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #292e34;
+}
+
+tr:hover {
+    background: var(--panel-hover);
+}
+
+/* Listas */
+ul, ol {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* Pie de página */
+footer {
+    background: #20252a;
+    border-top: 2px solid var(--gold);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: var(--text-secondary);
+}
+
+/* Diseño adaptable */
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+}

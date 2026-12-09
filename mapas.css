@@ -1,0 +1,50 @@
+body {
+  background-color: White;
+  color: white;
+  font-family: Verdana;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background: linear-gradient(
+		to bottom,     
+		red,     
+		blue,     
+    green
+	);
+}
+
+
+h1 {
+  color: orange;
+  text-align: center;
+  
+}
+
+
+a {
+  color: greenyellow;
+}
+
+
+ table {
+            border-collapse: collapse;
+            /* Bordes combinados */
+            width: 60%;
+            margin-top: 20px;
+        }
+
+        th,
+        td {
+            border: 3px solid #000000;
+            padding: 10px;
+            text-align: center;
+        }
+
+        thead {
+            background-color: #f2f2f2;
+        }
+
+        tfoot {
+            background-color: #e8e8e8;
+            font-weight: bold;
+            text-align: center;
+        }
